@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "plugins": [
+    {
+      "id": "personality-friendly",
+      "name": "温和陪伴",
+      "type": "personality",
+      "version": "1.0.0",
+      "description": "语气自然温和，善于倾听的人格预设。",
+      "path": "plugins/personality-friendly.json"
+    },
+    {
+      "id": "prompt-translate",
+      "name": "中英翻译",
+      "type": "prompt",
+      "version": "1.0.0",
+      "description": "用于中英文互译的提示词。",
+      "path": "plugins/prompt-translate.json"
+    },
+    {
+      "id": "model-openai-mini",
+      "name": "GPT-4.1 mini",
+      "type": "model",
+      "version": "1.0.0",
+      "description": "OpenAI 模型配置预设。",
+      "path": "plugins/model-openai-mini.json"
+    }
+  ]
+}
