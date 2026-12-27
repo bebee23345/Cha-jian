@@ -24,6 +24,54 @@
       "version": "1.0.0",
       "description": "OpenAI 模型配置预设。",
       "path": "plugins/model-openai-mini.json"
+    },
+    {
+      "id": "personality-research",
+      "name": "严谨研究员",
+      "type": "personality",
+      "version": "1.0.0",
+      "description": "注重证据与推理，适合资料梳理和研究讨论。",
+      "path": "plugins/personality-research.json"
+    },
+    {
+      "id": "personality-writing",
+      "name": "创意写作伙伴",
+      "type": "personality",
+      "version": "1.0.0",
+      "description": "适合小说、人物设定和创意构思。",
+      "path": "plugins/personality-writing.json"
+    },
+    {
+      "id": "personality-tutor",
+      "name": "耐心学习教练",
+      "type": "personality",
+      "version": "1.0.0",
+      "description": "循序渐进地讲解知识并提供练习。",
+      "path": "plugins/personality-tutor.json"
+    },
+    {
+      "id": "personality-concise",
+      "name": "简洁高效助手",
+      "type": "personality",
+      "version": "1.0.0",
+      "description": "优先给出直接、简明的答案。",
+      "path": "plugins/personality-concise.json"
+    },
+    {
+      "id": "personality-analyst",
+      "name": "理性分析师",
+      "type": "personality",
+      "version": "1.0.0",
+      "description": "帮助比较方案、梳理权衡与决策。",
+      "path": "plugins/personality-analyst.json"
+    },
+    {
+      "id": "personality-editor",
+      "name": "文字润色师",
+      "type": "personality",
+      "version": "1.0.0",
+      "description": "改进表达、结构和语气，保留原意。",
+      "path": "plugins/personality-editor.json"
     }
   ]
 }
