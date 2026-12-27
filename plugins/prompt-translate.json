@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "prompt-translate",
+  "type": "prompt",
+  "version": "1.0.0",
+  "data": {
+    "name": "中英翻译",
+    "text": "请将下面的内容译成{目标语言}，保持原意和语气，仅输出译文。\n\n{原文}"
+  }
+}
