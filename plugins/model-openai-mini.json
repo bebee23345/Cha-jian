@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "model-openai-mini",
+  "type": "model",
+  "version": "1.0.0",
+  "data": {
+    "displayName": "GPT-4.1 mini",
+    "modelId": "gpt-4.1-mini",
+    "baseUrl": "https://api.openai.com/v1",
+    "contextWindow": 128000,
+    "supportsStreaming": true
+  }
+}
